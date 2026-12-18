@@ -2,7 +2,7 @@
 
 # oskarbrzycki
 
-### data analyst — turns spreadsheets into scripts, then scripts into pipelines
+### data analyst - turns spreadsheets into scripts, then scripts into pipelines
 
 ![Profile views](https://komarev.com/ghpvc/?username=oskarbrzycki&style=for-the-badge&color=1a1b27&labelColor=1a1b27)
 
@@ -14,9 +14,8 @@ oskar@localhost
 ----------------
 OS: Windows 11
 Shell: python3 / T-SQL
-Editor: fastest one wins
 Languages: Python, SQL, R
-Tools: Power BI, pandas, numpy
+Tools: pytorch, scikit-learn, pandas, numpy
 Status: grinding, no days off
 
 ```
@@ -37,7 +36,7 @@ Full send. Always in the lab, always shipping.
 ## featured
 
 ### [llm-cerebroscope](https://github.com/oskarbrzycki/llm-cerebroscope)
-Forensic-grade RAG platform — local LLM + vector search that cites every answer back to the exact source chunk. Zero hallucinated claims, full audit trail.
+Forensic-grade RAG platform - local LLM + vector search that cites every answer back to the exact source chunk. Zero hallucinated claims, full audit trail.
 
 ---
 
